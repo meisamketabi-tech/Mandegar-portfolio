@@ -1,18 +1,23 @@
-# MANDEGAR — Architecture Portfolio Concept
+# MANDEGAR — Architecture Portfolio
 
-نسخه مفهومی سایت با تصاویر معماری منتخب از وب برای نمایش جهت هنری و چیدمان بصری.
+وب‌سایت فارسی معرفی ماندگار با تمرکز بر پروژه مسکونی ماندگار و جزئیات معماری.
 
-## تصویرهای استفاده‌شده
-- Hero / نمای ویلای معاصر: https://rapidimmobilier.com/assets/hero-villa-facade-modern-Ba5JQ2nQ.jpeg
-- فضای داخلی چوب و سنگ: https://coohom-biz-sg-s3.coohom.com/ins/static/case/espacio-interior-diseno-arquitectura-integrado-1774868234386810900.jpg
-- نمای بتنی و شیشه‌ای: https://amazingarchitecture.com/storage/files/1742/architecture-projects/mcleod-bovell-modern-houses/liminal-house/liminal-house-west-vancouver-mcleod-bovell-modern-houses-2.jpg
+## صفحات
+- `index.html`: معرفی برند و پروژه منتخب
+- `project.html`: معرفی پروژه، نمای شمالی و جنوبی، متریال‌ها، نورپردازی و فضاهای داخلی
+- `styles.css`: طراحی واکنش‌گرا و هویت بصری
+- `app.js`: تعاملات منو و نوار پیشرفت
+- `assets/mandegar-logo.svg`: لوگوی ماندگار
 
-## مهم
-تصاویر بالا نمونه‌های مفهومی از پروژه‌های دیگران هستند؛ تصاویر واقعی پروژه‌های ماندگار نیستند و نباید به‌عنوان نمونه‌کار شرکت معرفی شوند. پیش از انتشار تجاری، مجوز استفاده یا جایگزین‌کردن تصاویر با تصاویر دارای مجوز مناسب ضروری است. تصاویر از راه دور بارگذاری می‌شوند؛ برای پایداری بیشتر می‌توان در مرحله بعد نسخه‌های مجاز را داخل assets مخزن ذخیره کرد.
+## مبنای اطلاعات پروژه
+متریال‌ها و توضیحات فنی صفحه پروژه بر اساس دو دفترچه ارسالی تهیه شده‌اند:
+- Facade Booklet.pdf
+- Interior Booklet.pdf
 
-## ساختار
-- index.html: صفحه اصلی
-- project.html: صفحه پروژه
-- styles.css: طراحی واکنش‌گرا و موشن
-- app.js: تعاملات
-- assets/mandegar-logo.svg: لوگوی مخزن
+تهیه‌کننده دفترچه‌ها: ShahrA Shahr | Art & Architecture Office، پاییز ۱۴۰۴.
+
+## وضعیت تصاویر
+در این مرحله، تصاویر پس‌زمینه موجود در صفحه جزئیات، تصاویر مرجع اینترنتی‌اند و رندرهای واقعی دفترچه‌های پروژه نیستند. جایگزینی آن‌ها با رندرهای استخراج‌شده از دفترچه‌ها در مرحله بعد انجام می‌شود. اطلاعات متریال و توضیحات صفحه از دفترچه‌ها استخراج شده‌اند.
+
+## انتشار
+GitHub Pages باید روی شاخه `main` و پوشه ریشه (root) تنظیم شده باشد.
