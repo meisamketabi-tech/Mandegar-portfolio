@@ -26,3 +26,9 @@
 .page-links a:hover{color:var(--gold);border-color:var(--gold)}
 .page-links b{color:var(--gold);font-size:18px}
 @media(max-width:800px){.page-links{grid-template-columns:1fr;gap:0}.hero-building{background-position:58% center}}
+
+
+/* Booklet-derived facade image */
+.hero-building{background-image:url('assets/facade-hero.webp')!important;background-position:center 45%;background-size:cover;background-repeat:no-repeat}
+.featured-photo{background-image:linear-gradient(90deg,rgba(12,11,9,.5),rgba(12,11,9,.18)),url('assets/facade-hero.webp')!important;background-position:center 45%;background-size:cover}
+.facade-cover{background-image:linear-gradient(90deg,rgba(10,10,9,.62),rgba(10,10,9,.12)),url('assets/facade-hero.webp')!important;background-position:center 46%;background-size:cover}
