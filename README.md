@@ -1,17 +1,18 @@
-# MANDEGAR — Luxury Portfolio
+# MANDEGAR — Architecture Portfolio Concept
 
-وب‌سایت فارسی و راست‌چین معرفی ماندگار با طراحی الهام‌گرفته از پرزنتیشن‌های لوکس معماری.
+نسخه مفهومی سایت با تصاویر معماری منتخب از وب برای نمایش جهت هنری و چیدمان بصری.
 
-## Files
+## تصویرهای استفاده‌شده
+- Hero / نمای ویلای معاصر: https://rapidimmobilier.com/assets/hero-villa-facade-modern-Ba5JQ2nQ.jpeg
+- فضای داخلی چوب و سنگ: https://coohom-biz-sg-s3.coohom.com/ins/static/case/espacio-interior-diseno-arquitectura-integrado-1774868234386810900.jpg
+- نمای بتنی و شیشه‌ای: https://amazingarchitecture.com/storage/files/1742/architecture-projects/mcleod-bovell-modern-houses/liminal-house/liminal-house-west-vancouver-mcleod-bovell-modern-houses-2.jpg
+
+## مهم
+تصاویر بالا نمونه‌های مفهومی از پروژه‌های دیگران هستند؛ تصاویر واقعی پروژه‌های ماندگار نیستند و نباید به‌عنوان نمونه‌کار شرکت معرفی شوند. پیش از انتشار تجاری، مجوز استفاده یا جایگزین‌کردن تصاویر با تصاویر دارای مجوز مناسب ضروری است. تصاویر از راه دور بارگذاری می‌شوند؛ برای پایداری بیشتر می‌توان در مرحله بعد نسخه‌های مجاز را داخل assets مخزن ذخیره کرد.
+
+## ساختار
 - index.html: صفحه اصلی
-- project.html: صفحه جزئیات پروژه شهرک کارمندان
-- styles.css: طراحی واکنش‌گرا، هویت بصری و موشن
-- app.js: منوی موبایل، reveal، نوار پیشرفت اسکرول و parallax
-- assets/mandegar-logo.svg: لوگوی موجود در مخزن
-- assets/mandegar-hero.svg: تصویر مفهومی موقت موجود در مخزن
-
-## توجه
-تصویر Hero فعلی یک تصویر مفهومی موقت است و عکس واقعی پروژه نیست. در مرحله بعد باید با عکس اصلی نمای ساختمان و تصاویر واقعی پروژه جایگزین شود. لوگو از فایل موجود در مخزن استفاده می‌کند.
-
-## Publish
-در GitHub Pages شاخه main و پوشه root را انتخاب کنید.
+- project.html: صفحه پروژه
+- styles.css: طراحی واکنش‌گرا و موشن
+- app.js: تعاملات
+- assets/mandegar-logo.svg: لوگوی مخزن
